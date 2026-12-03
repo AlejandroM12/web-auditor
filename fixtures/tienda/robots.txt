@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /carrito.html
+Sitemap: __ORIGIN__/sitemap.xml

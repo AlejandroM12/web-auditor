@@ -1,0 +1,15 @@
+nombre,sector,localidad,provincia,pais,web,instagram,email,telefono,fuente,observaciones
+Ferretería El Tornillo (ficticia),ferreteria,Formosa,Formosa,Argentina,https://www.eltornillo-ficticia.test/,@eltornillo_ficticia,ventas@eltornillo-ficticia.test,+54 370 4000000,Ficticio de prueba,"Empresa inventada, para pruebas"
+Ferreteria El Tornillo,construccion,Formosa,Formosa,,http://eltornillo-ficticia.test/inicio,,,,Ficticio de prueba,Mismo dominio con otra forma de escribirlo
+Estudio Contable Norte S.R.L. (ficticio),estudio contable,Resistencia,Chaco,Argentina,estudionorte-ficticio.test,,info@estudionorte-ficticio.test,,Ficticio de prueba,
+Estudio Contable Norte SRL,servicios profesionales,Resistencia,Chaco,Argentina,,,,,Ficticio de prueba,Mismo nombre y localidad pero sin sitio: posible duplicado a revisar
+Panadería La Espiga (ficticia),comercios,Clorinda,Formosa,Argentina,,,,,Ficticio de prueba,Empresa SIN sitio web confirmado
+Clínica Horizonte (ficticia),clinica,Corrientes,Corrientes,Argentina,clinicahorizonte-ficticia.test,,,,Ficticio de prueba,
+Restaurante Mirador (ficticio),restaurante,Posadas,Misiones,Argentina,mirador-ficticio.test,@mirador_ficticio,,3764000000,Ficticio de prueba,
+Hotel Ribera (ficticio),hotel,Buenos Aires,CABA,Argentina,hotelribera-ficticio.test,,,,Ficticio de prueba,
+Tienda Sol (ficticia),tienda online,Salta,Salta,Argentina,tiendasol-ficticia.test,,correo-invalido,12,Ficticio de prueba,Correo y teléfono inválidos: se ignoran con aviso
+,comercio,Formosa,Formosa,Argentina,sinnombre-ficticio.test,,,,Ficticio de prueba,Fila inválida: falta el nombre
+Servidor Interno (ficticio),otro,Formosa,Formosa,Argentina,http://localhost:8080/,,,,Ficticio de prueba,Fila inválida: dominio interno no permitido
+Constructora Delta (ficticia),obras,Formosa,Formosa,Argentina,constructoradelta-ficticia.test,,,,Ficticio de prueba,
+Taller Mecánico Ruta 11 (ficticio),taller mecanico,Formosa,Formosa,Argentina,tallerruta11-ficticio.test,,,,Ficticio de prueba,Dominio que luego se excluye
+Instituto Saber (ficticio),instituto,Asunción,,Paraguay,institutosaber-ficticio.test,,,,Ficticio de prueba,Otro país
