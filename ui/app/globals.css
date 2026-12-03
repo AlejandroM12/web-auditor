@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+/* Identidad AtajoLab (verde oficial #0f6e62 = brand-600) */
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --color-brand-50: #effaf6;
+  --color-brand-100: #d8f1e9;
+  --color-brand-200: #b3e2d5;
+  --color-brand-300: #82ccbb;
+  --color-brand-500: #2b9080;
+  --color-brand-600: #0f6e62;
+  --color-brand-700: #0d5c53;
+  --color-brand-800: #0d4a44;
+  --color-ink: #13211e;
+  --color-muted: #586763;
+  --color-line: #dde5e2;
+  --color-surface: #f5f8f7;
+}
+
+body { background: var(--color-surface); color: var(--color-ink); }
+a { color: var(--color-brand-700); }
+:focus-visible { outline: 2px solid var(--color-brand-600); outline-offset: 2px; }
+table th { font-weight: 600; }
