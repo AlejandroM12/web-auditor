@@ -1,0 +1,9 @@
+{
+  "_fuente": "Datos de contacto oficiales de AtajoLab tomados de atajolab-web/src/data/site.ts (nombre, sitio y correo). El resto se completa solo con datos confirmados; los campos en null no se muestran.",
+  "nombre": "AtajoLab",
+  "sitio": "https://atajolab.dev",
+  "email": "atajolab.tools@gmail.com",
+  "whatsapp": null,
+  "telefono": null,
+  "responsable": null
+}

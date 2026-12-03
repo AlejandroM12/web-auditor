@@ -1,0 +1,16 @@
+{
+  "_nota": "Configuración del ranking comercial. Los pesos suman 1. Un factor DESCONOCIDO no puntúa ni penaliza: se excluye del promedio y baja la 'confianza' del ranking. Los valores de 'cercania' y 'necesidadSinSitio' son criterios comerciales de AtajoLab (editables), no datos medidos.",
+  "pesos": { "relevancia": 0.30, "evidencia": 0.15, "viabilidad": 0.15, "plataforma": 0.05, "afinidad": 0.15, "cercania": 0.10, "contacto": 0.10 },
+  "relevancia": {
+    "areas": { "Velocidad de carga": 5, "Contacto y consultas": 5, "Visibilidad en buscadores": 4, "Uso en celulares y diseño": 4, "Seguridad y confianza": 3, "Funcionamiento técnico": 3, "Accesibilidad": 2 },
+    "prioridad": { "Alta": 3, "Media": 2, "Baja": 1 },
+    "pesoPosicion": [0.5, 0.25, 0.25]
+  },
+  "evidencia": { "confianza": { "Alta": 100, "Media": 60, "Baja": 30 }, "bonusCaptura": 10 },
+  "viabilidad": { "configuracion": 90, "plantilla": 70, "integracion": 55, "desarrollo": 75, "plataforma": 10 },
+  "afinidad": { "comprobada": 100, "potencial": 70, "pendiente": 35 },
+  "cercania": { "provincias": { "Formosa": 100, "Chaco": 75, "Corrientes": 75, "Misiones": 75 }, "argentina": 40, "otroPais": 15 },
+  "contacto": { "dosOMasCanales": 100, "unCanal": 70, "sitioSinCanalesVisibles": 30 },
+  "necesidadSinSitio": 40,
+  "umbralAuditoria": 40
+}

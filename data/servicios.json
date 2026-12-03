@@ -1,0 +1,37 @@
+{
+  "_nota": "Catálogo de servicios y productos de AtajoLab para relacionar NECESIDADES con ofertas. Las descripciones de productos provienen de los README de los proyectos de AtajoLab; completar o corregir aquí. Un producto nunca se marca como necesidad «comprobada»: solo como «pendiente de confirmar» y con el motivo del rubro.",
+  "servicios": [
+    { "id": "desarrollo-web", "nombre": "Desarrollo de páginas web", "tipo": "servicio", "descripcion": "Sitio web nuevo para empresas que hoy no tienen uno confirmado." },
+    { "id": "rediseno-web", "nombre": "Rediseño web", "tipo": "servicio", "descripcion": "Rediseño visual y de experiencia, incluida la adaptación a celulares." },
+    { "id": "rendimiento", "nombre": "Optimización de rendimiento", "tipo": "servicio", "descripcion": "Mejora de velocidad de carga, peso de imágenes y estabilidad visual." },
+    { "id": "seo", "nombre": "SEO técnico", "tipo": "servicio", "descripcion": "Títulos, descripciones, canonical, sitemap y datos estructurados." },
+    { "id": "accesibilidad", "nombre": "Accesibilidad", "tipo": "servicio", "descripcion": "Contraste, etiquetas, textos alternativos y navegación con teclado (WCAG)." },
+    { "id": "comercio-electronico", "nombre": "Comercio electrónico", "tipo": "servicio", "descripcion": "Tienda o catálogo digital con compra o consulta por producto." },
+    { "id": "automatizacion", "nombre": "Automatización de procesos", "tipo": "servicio", "descripcion": "Automatizar tareas repetitivas (datos, reportes, avisos)." },
+    { "id": "desarrollo-a-medida", "nombre": "Desarrollo de software a medida", "tipo": "servicio", "descripcion": "Funciones, formularios o integraciones propias." },
+    { "id": "mantenimiento-web", "nombre": "Mantenimiento web", "tipo": "servicio", "descripcion": "Corrección de errores, actualizaciones y seguimiento del sitio." },
+    { "id": "agendia", "nombre": "Agendia", "tipo": "producto", "descripcion": "Plataforma de turnos, reservas online y recordatorios automáticos para profesionales y pequeños equipos.", "fuente": "README de turnos-app (Agendia)" },
+    { "id": "atajolab-presupuestos", "nombre": "AtajoLab Presupuestos", "tipo": "producto", "descripcion": "Creación de presupuestos profesionales, descarga en PDF y envío a clientes.", "fuente": "README de presupuestos" },
+    { "id": "qr-nfc", "nombre": "Soluciones QR y NFC", "tipo": "producto", "descripcion": "Soportes con QR y NFC: reseñas de Google, menús para restaurantes, tarjetas digitales, stickers y credenciales.", "fuente": "README de atajolab-shop" }
+  ],
+  "mapeoDesdeInformesComerciales": {
+    "Optimización de rendimiento": "rendimiento",
+    "SEO técnico": "seo",
+    "Mejora responsive": "rediseno-web",
+    "Rediseño visual": "rediseno-web",
+    "Accesibilidad": "accesibilidad",
+    "Formularios": "desarrollo-a-medida",
+    "Desarrollo de funcionalidades": "desarrollo-a-medida",
+    "Corrección de errores": "mantenimiento-web",
+    "Mantenimiento": "mantenimiento-web",
+    "Automatización de procesos": "automatizacion",
+    "Catálogos digitales": "comercio-electronico",
+    "Sistemas de turnos": "agendia"
+  },
+  "productosSoloPendientes": ["agendia", "atajolab-presupuestos", "qr-nfc", "comercio-electronico"],
+  "afinidadPorRubro": [
+    { "servicio": "agendia", "rubros": ["salud", "servicios-profesionales", "educacion"], "motivo": "rubros que suelen trabajar con turnos o citas; no se sabe si hoy los gestionan a mano" },
+    { "servicio": "atajolab-presupuestos", "rubros": ["construccion", "servicios-profesionales", "automotores", "comercio-local"], "motivo": "rubros que suelen presupuestar trabajos o productos; no se sabe cómo lo hacen hoy" },
+    { "servicio": "qr-nfc", "rubros": ["gastronomia", "hoteleria", "comercio-local"], "motivo": "rubros donde el menú digital o las reseñas por QR pueden aplicar; no se sabe si les interesa" }
+  ]
+}
