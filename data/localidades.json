@@ -1,0 +1,15 @@
+{
+  "_nota": "Localidades para el descubrimiento. Coordenadas aproximadas del centro urbano y radio de búsqueda en metros; ajustar si hace falta. Se empieza por Formosa Capital y queda preparada la ampliación a otras localidades de Formosa y del NEA.",
+  "localidades": [
+    { "id": "formosa", "nombre": "Formosa (Capital)", "provincia": "Formosa", "pais": "Argentina", "lat": -26.1775, "lon": -58.1781, "radioM": 9000, "activa": true },
+    { "id": "clorinda", "nombre": "Clorinda", "provincia": "Formosa", "pais": "Argentina", "lat": -25.285, "lon": -57.719, "radioM": 5000, "activa": true },
+    { "id": "pirane", "nombre": "Pirané", "provincia": "Formosa", "pais": "Argentina", "lat": -25.73, "lon": -59.106, "radioM": 4000, "activa": true },
+    { "id": "el-colorado", "nombre": "El Colorado", "provincia": "Formosa", "pais": "Argentina", "lat": -26.309, "lon": -59.368, "radioM": 3500, "activa": true },
+    { "id": "ibarreta", "nombre": "Ibarreta", "provincia": "Formosa", "pais": "Argentina", "lat": -25.206, "lon": -59.857, "radioM": 3500, "activa": true },
+    { "id": "las-lomitas", "nombre": "Las Lomitas", "provincia": "Formosa", "pais": "Argentina", "lat": -24.706, "lon": -60.589, "radioM": 3500, "activa": true },
+    { "id": "laguna-blanca", "nombre": "Laguna Blanca", "provincia": "Formosa", "pais": "Argentina", "lat": -25.125, "lon": -58.242, "radioM": 3000, "activa": true },
+    { "id": "resistencia", "nombre": "Resistencia", "provincia": "Chaco", "pais": "Argentina", "lat": -27.4511, "lon": -58.9867, "radioM": 9000, "activa": false },
+    { "id": "corrientes", "nombre": "Corrientes", "provincia": "Corrientes", "pais": "Argentina", "lat": -27.4692, "lon": -58.8306, "radioM": 9000, "activa": false },
+    { "id": "posadas", "nombre": "Posadas", "provincia": "Misiones", "pais": "Argentina", "lat": -27.3671, "lon": -55.8961, "radioM": 9000, "activa": false }
+  ]
+}
