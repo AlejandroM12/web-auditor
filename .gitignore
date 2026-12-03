@@ -1,0 +1,17 @@
+node_modules
+.next*
+*.log
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+.claude/
+
+# Audit output and local validation: generated per run, never versioned
+reports/
+data/audits/
+
+# Local company registry and caches (real business data stays on the user's machine)
+data/leads.db*

@@ -1,0 +1,42 @@
+{
+  "name": "atajolab-web-auditor",
+  "version": "1.4.0",
+  "description": "Local-first tool to discover local business websites, audit them non-intrusively (Playwright, Lighthouse, axe-core) and generate commercial reports",
+  "homepage": "https://atajolab.dev",
+  "repository": { "type": "git", "url": "https://github.com/AlejandroM12/web-auditor.git" },
+  "scripts": {
+    "web-audit": "tsx src/cli.ts",
+    "report": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --disable-warning=ExperimentalWarning --import tsx --test tests/unit/*.test.ts",
+    "test:fixtures": "node --disable-warning=ExperimentalWarning --import tsx --test --test-concurrency=1 --test-timeout=600000 tests/fixtures/*.test.ts",
+    "commercial": "tsx src/commercial/cli.ts",
+    "leads": "node --disable-warning=ExperimentalWarning --import tsx src/leads/cli.ts",
+    "app": "node --disable-warning=ExperimentalWarning --import tsx scripts/app.ts",
+    "app:dev": "node --disable-warning=ExperimentalWarning --import tsx scripts/app.ts --dev",
+    "app:build": "pnpm --filter atajolab-auditor-ui build",
+    "test:ui": "node --disable-warning=ExperimentalWarning --import tsx --test --test-concurrency=1 --test-timeout=900000 tests/ui/*.test.ts"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.1.3",
+      "onFail": "download"
+    }
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "axe-core": "^4.14.1",
+    "cheerio": "^1.2.0",
+    "chrome-launcher": "^1.2.3",
+    "lighthouse": "^13.6.0",
+    "playwright": "^1.65.1"
+  },
+  "private": true,
+  "main": "src/index.ts"
+}
